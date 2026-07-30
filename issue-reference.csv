@@ -1,0 +1,11 @@
+Requirement,Exact Issue Title,Label,Estimate,Initial Column,Sprint,Final Column
+1,Need the ability to create a product in the catalog,enhancement,3,Product Backlog,Yes,Done
+2,Need the ability to retrieve a product from the catalog,enhancement,2,Product Backlog,Yes,Done
+3,Need the ability to update a product in the catalog,enhancement,5,Product Backlog,Yes,In Progress
+4,Need the ability to delete a product from the catalog,enhancement,3,Product Backlog,Yes,Sprint Backlog
+5,Need the ability to Like a product in the catalog,enhancement,2,Product Backlog,No,Product Backlog
+6,Need the ability to Dislike a product in the catalog,enhancement,2,Product Backlog,No,Product Backlog
+7,Need the ability to list all products in the catalog,enhancement,5,Icebox,No,Icebox
+8,Need the ability to query a subset of products in the catalog,enhancement,8,Icebox,No,Icebox
+9,Must be hosted in the cloud,technical debt,8,Product Backlog,No,Product Backlog
+10,Must have automation to deploy new changes to the cloud,technical debt,8,Product Backlog,No,Product Backlog
